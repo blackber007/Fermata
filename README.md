@@ -58,7 +58,7 @@ The project includes several optional addon modules that extend functionality:
 * **mlkit** - ML Kit integration for enhanced features
 * **sftp** - SFTP protocol support for remote media
 * **smb** - SMB/CIFS network share support
-* **tv** - IPTV addon with EPG and catchup support
+* **tv** - IPTV addon with EPG and Catchup support
 * **vlc** - VLC media engine with advanced codec support
 * **web** - YouTube and web media support
 * **whisper** - Whisper speech recognition integration
