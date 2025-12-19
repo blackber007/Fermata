@@ -22,6 +22,47 @@ Supported features:
 * Pluggable media engines: MediaPlayer, ExoPlayer and VLC
 * Video player with support for subtitles and audio streams (VLC Engine only)
 
+## What are the Fermata Apps?
+
+The Fermata project includes multiple app variants and components:
+
+### Main Applications
+
+#### 1. Fermata Mobile (Standard App)
+The primary media player application for Android smartphones and tablets. This is the standard version available on Google Play Store with full media playback capabilities, library management, and TV support.
+
+**Package ID:** `me.aap.fermata`
+
+#### 2. Fermata Auto (Android Auto Variant)
+An enhanced version that includes all mobile features plus specialized Android Auto integration services for in-car entertainment systems.
+
+**Package ID:** `me.aap.fermata.auto`
+
+### Android Auto Services (included in Auto variant)
+
+The Auto variant includes three specialized services for Android Auto integration:
+
+1. **CarService** - Main Android Auto projection service that provides the primary media player interface in compatible head units
+2. **MirrorService** - Allows screen mirroring of Android apps to Android Auto compatible displays
+3. **MirrorServiceFS** - Full-screen mirroring service for Android Automotive OS that uses the Car App Library navigation template
+
+### Addon Modules
+
+The project includes several optional addon modules that extend functionality:
+
+* **cast** - Chromecast and casting support
+* **chat** - ChatGPT integration for voice interactions
+* **exoplayer** - ExoPlayer media engine support
+* **felex** - Language learning features
+* **gdrive** - Google Drive integration
+* **mlkit** - ML Kit integration for enhanced features
+* **sftp** - SFTP protocol support for remote media
+* **smb** - SMB/CIFS network share support
+* **tv** - IPTV addon with EPG and catchup support
+* **vlc** - VLC media engine with advanced codec support
+* **web** - YouTube and web media support
+* **whisper** - Whisper speech recognition integration
+
 ## Building the project
 * Download and install the latest Android SDK or Android Studio from https://developer.android.com/studio/
 * Set the environment variable ANDROID_SDK_ROOT pointing to the SDK directory
